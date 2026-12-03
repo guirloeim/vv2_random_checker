@@ -116276,6 +116276,15 @@
         "adjustedLP": 4774,
         "timestamp": "2026-12-02T21:25:48.502321+00:00",
         "region": "NA"
+      },
+      {
+        "summonerName": "staples",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 617,
+        "adjustedLP": 4617,
+        "timestamp": "2026-12-03T10:09:05.253105+00:00",
+        "region": "NA"
       }
     ],
     "Sir Kledington": [
@@ -128284,6 +128293,15 @@
         "adjustedLP": 4070,
         "timestamp": "2026-12-02T21:25:22.118927+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Sir Kledington",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 70,
+        "adjustedLP": 4070,
+        "timestamp": "2026-12-03T10:08:39.100103+00:00",
+        "region": "EUW"
       }
     ],
     "BLBO": [
@@ -140174,6 +140192,15 @@
         "lp": 96,
         "adjustedLP": 2796,
         "timestamp": "2026-12-02T21:25:25.027432+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "BLBO",
+        "tier": "DIAMOND",
+        "rank": "I",
+        "lp": 96,
+        "adjustedLP": 2796,
+        "timestamp": "2026-12-03T10:08:41.886473+00:00",
         "region": "EUW"
       }
     ],
@@ -158684,6 +158711,15 @@
         "lp": 10,
         "adjustedLP": 1810,
         "timestamp": "2026-12-02T21:25:31.860438+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "blueqion(smurf)",
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 10,
+        "adjustedLP": 1810,
+        "timestamp": "2026-12-03T10:08:48.665349+00:00",
         "region": "EUW"
       }
     ],
