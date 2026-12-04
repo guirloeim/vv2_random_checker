@@ -45970,6 +45970,15 @@
         "adjustedLP": 2433,
         "timestamp": "2026-12-03T09:29:36.470196+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Big2080",
+        "tier": "DIAMOND",
+        "rank": "III",
+        "lp": 17,
+        "adjustedLP": 2517,
+        "timestamp": "2026-12-04T16:27:57.482455+00:00",
+        "region": "EUW"
       }
     ],
     "Yui": [
@@ -57192,6 +57201,15 @@
         "lp": 33,
         "adjustedLP": 2533,
         "timestamp": "2026-12-04T00:30:18.322652+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Yui",
+        "tier": "DIAMOND",
+        "rank": "III",
+        "lp": 33,
+        "adjustedLP": 2533,
+        "timestamp": "2026-12-04T16:28:00.337426+00:00",
         "region": "EUW"
       }
     ],
@@ -68667,6 +68685,15 @@
         "lp": 30,
         "adjustedLP": 2230,
         "timestamp": "2026-12-04T00:30:21.237008+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Wiowid",
+        "tier": "EMERALD",
+        "rank": "II",
+        "lp": 30,
+        "adjustedLP": 2230,
+        "timestamp": "2026-12-04T16:28:03.203062+00:00",
         "region": "EUW"
       }
     ],
@@ -94771,6 +94798,15 @@
         "adjustedLP": 1712,
         "timestamp": "2026-12-04T00:30:28.298492+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "sevan",
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 12,
+        "adjustedLP": 1712,
+        "timestamp": "2026-12-04T16:28:10.068762+00:00",
+        "region": "EUW"
       }
     ],
     "Feels": [
@@ -106094,6 +106130,15 @@
         "lp": 506,
         "adjustedLP": 4506,
         "timestamp": "2026-12-04T00:30:41.584839+00:00",
+        "region": "NA"
+      },
+      {
+        "summonerName": "Feels",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 619,
+        "adjustedLP": 4619,
+        "timestamp": "2026-12-04T16:28:22.908952+00:00",
         "region": "NA"
       }
     ],
@@ -247031,6 +247076,15 @@
         "lp": 40,
         "adjustedLP": 1240,
         "timestamp": "2026-12-04T00:30:43.178624+00:00",
+        "region": "NA"
+      },
+      {
+        "summonerName": "FroneZone",
+        "tier": "GOLD",
+        "rank": "IV",
+        "lp": 40,
+        "adjustedLP": 1240,
+        "timestamp": "2026-12-04T16:28:24.535403+00:00",
         "region": "NA"
       }
     ],
