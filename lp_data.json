@@ -116591,6 +116591,15 @@
         "adjustedLP": 4572,
         "timestamp": "2026-12-06T07:20:45.416706+00:00",
         "region": "NA"
+      },
+      {
+        "summonerName": "staples",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 572,
+        "adjustedLP": 4572,
+        "timestamp": "2026-12-06T17:01:08.011052+00:00",
+        "region": "NA"
       }
     ],
     "Sir Kledington": [
@@ -128652,6 +128661,15 @@
         "lp": 70,
         "adjustedLP": 4070,
         "timestamp": "2026-12-06T07:20:18.965036+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Sir Kledington",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 70,
+        "adjustedLP": 4070,
+        "timestamp": "2026-12-06T17:00:40.638682+00:00",
         "region": "EUW"
       }
     ],
@@ -213575,6 +213593,15 @@
         "lp": 94,
         "adjustedLP": 2694,
         "timestamp": "2026-12-06T07:20:40.981017+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "veigarv2",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "lp": 94,
+        "adjustedLP": 2694,
+        "timestamp": "2026-12-06T17:01:03.360087+00:00",
         "region": "EUW"
       }
     ],
