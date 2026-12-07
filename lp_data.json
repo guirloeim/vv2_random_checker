@@ -46024,6 +46024,15 @@
         "adjustedLP": 2525,
         "timestamp": "2026-12-07T07:10:41.550210+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Big2080",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "lp": 16,
+        "adjustedLP": 2616,
+        "timestamp": "2026-12-07T21:02:59.398304+00:00",
+        "region": "EUW"
       }
     ],
     "Yui": [
@@ -57300,6 +57309,15 @@
         "lp": 33,
         "adjustedLP": 2533,
         "timestamp": "2026-12-07T07:10:44.618126+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Yui",
+        "tier": "DIAMOND",
+        "rank": "III",
+        "lp": 33,
+        "adjustedLP": 2533,
+        "timestamp": "2026-12-07T21:03:02.191163+00:00",
         "region": "EUW"
       }
     ],
@@ -68829,6 +68847,15 @@
         "lp": 7,
         "adjustedLP": 2207,
         "timestamp": "2026-12-07T07:10:47.657282+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Wiowid",
+        "tier": "EMERALD",
+        "rank": "II",
+        "lp": 7,
+        "adjustedLP": 2207,
+        "timestamp": "2026-12-07T21:03:05.043701+00:00",
         "region": "EUW"
       }
     ],
@@ -106364,6 +106391,15 @@
         "lp": 847,
         "adjustedLP": 4847,
         "timestamp": "2026-12-07T07:11:08.377099+00:00",
+        "region": "NA"
+      },
+      {
+        "summonerName": "Feels",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 844,
+        "adjustedLP": 4844,
+        "timestamp": "2026-12-07T21:03:24.638528+00:00",
         "region": "NA"
       }
     ],
@@ -247707,6 +247743,15 @@
         "adjustedLP": 1240,
         "timestamp": "2026-12-07T07:11:09.759417+00:00",
         "region": "NA"
+      },
+      {
+        "summonerName": "FroneZone",
+        "tier": "GOLD",
+        "rank": "IV",
+        "lp": 40,
+        "adjustedLP": 1240,
+        "timestamp": "2026-12-07T21:03:26.286987+00:00",
+        "region": "NA"
       }
     ],
     "Lexa": [
@@ -262956,6 +263001,15 @@
         "lp": 1260,
         "adjustedLP": 5260,
         "timestamp": "2026-12-07T07:11:06.998222+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "SaNkKe",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 1260,
+        "adjustedLP": 5260,
+        "timestamp": "2026-12-07T21:03:22.902266+00:00",
         "region": "EUW"
       }
     ],
