@@ -116834,6 +116834,15 @@
         "adjustedLP": 4693,
         "timestamp": "2026-12-08T20:18:53.235930+00:00",
         "region": "NA"
+      },
+      {
+        "summonerName": "staples",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 776,
+        "adjustedLP": 4776,
+        "timestamp": "2026-12-09T11:07:43.994521+00:00",
+        "region": "NA"
       }
     ],
     "Sir Kledington": [
@@ -128923,6 +128932,15 @@
         "adjustedLP": 4070,
         "timestamp": "2026-12-07T21:46:55.227084+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Sir Kledington",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 70,
+        "adjustedLP": 4070,
+        "timestamp": "2026-12-09T11:07:16.424491+00:00",
+        "region": "EUW"
       }
     ],
     "BLBO": [
@@ -140885,6 +140903,15 @@
         "lp": 96,
         "adjustedLP": 2796,
         "timestamp": "2026-12-08T10:50:29.381822+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "BLBO",
+        "tier": "DIAMOND",
+        "rank": "I",
+        "lp": 96,
+        "adjustedLP": 2796,
+        "timestamp": "2026-12-09T11:07:19.431721+00:00",
         "region": "EUW"
       }
     ],
@@ -159476,6 +159503,15 @@
         "lp": 10,
         "adjustedLP": 1810,
         "timestamp": "2026-12-08T20:18:35.707768+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "blueqion(smurf)",
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 10,
+        "adjustedLP": 1810,
+        "timestamp": "2026-12-09T11:07:26.756926+00:00",
         "region": "EUW"
       }
     ],
@@ -231860,6 +231896,15 @@
         "lp": 49,
         "adjustedLP": 2649,
         "timestamp": "2026-12-08T20:18:40.164630+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "veigarv2(AzirSmurf)",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "lp": 49,
+        "adjustedLP": 2649,
+        "timestamp": "2026-12-09T11:07:31.175656+00:00",
         "region": "EUW"
       }
     ],
