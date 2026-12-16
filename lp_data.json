@@ -117608,6 +117608,15 @@
         "adjustedLP": 5345,
         "timestamp": "2026-12-16T11:41:46.537924+00:00",
         "region": "NA"
+      },
+      {
+        "summonerName": "staples",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 1375,
+        "adjustedLP": 5375,
+        "timestamp": "2026-12-16T18:53:18.643077+00:00",
+        "region": "NA"
       }
     ],
     "Sir Kledington": [
@@ -129832,6 +129841,15 @@
         "adjustedLP": 4075,
         "timestamp": "2026-12-16T11:41:20.130618+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Sir Kledington",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 75,
+        "adjustedLP": 4075,
+        "timestamp": "2026-12-16T18:52:51.748890+00:00",
+        "region": "EUW"
       }
     ],
     "BLBO": [
@@ -141929,6 +141947,15 @@
         "lp": 14,
         "adjustedLP": 4014,
         "timestamp": "2026-12-16T11:41:22.950675+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "BLBO",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 14,
+        "adjustedLP": 4014,
+        "timestamp": "2026-12-16T18:52:54.637231+00:00",
         "region": "EUW"
       }
     ],
@@ -160655,6 +160682,15 @@
         "lp": 10,
         "adjustedLP": 1810,
         "timestamp": "2026-12-16T11:41:29.777722+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "blueqion(smurf)",
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 10,
+        "adjustedLP": 1810,
+        "timestamp": "2026-12-16T18:53:01.638226+00:00",
         "region": "EUW"
       }
     ],
@@ -215394,6 +215430,15 @@
         "adjustedLP": 2694,
         "timestamp": "2026-12-16T11:41:42.169564+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "veigarv2",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "lp": 94,
+        "adjustedLP": 2694,
+        "timestamp": "2026-12-16T18:53:14.249674+00:00",
+        "region": "EUW"
       }
     ],
     "reynor": [
@@ -233534,6 +233579,15 @@
         "lp": 49,
         "adjustedLP": 2649,
         "timestamp": "2026-12-16T11:41:33.974297+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "veigarv2(AzirSmurf)",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "lp": 49,
+        "adjustedLP": 2649,
+        "timestamp": "2026-12-16T18:53:05.897770+00:00",
         "region": "EUW"
       }
     ],
