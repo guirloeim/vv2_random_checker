@@ -46357,6 +46357,15 @@
         "adjustedLP": 4008,
         "timestamp": "2026-12-27T04:58:29.088881+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Big2080",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 8,
+        "adjustedLP": 4008,
+        "timestamp": "2026-12-27T14:53:41.446419+00:00",
+        "region": "EUW"
       }
     ],
     "Yui": [
@@ -57966,6 +57975,15 @@
         "lp": 33,
         "adjustedLP": 2533,
         "timestamp": "2026-12-27T04:58:32.296881+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Yui",
+        "tier": "DIAMOND",
+        "rank": "III",
+        "lp": 33,
+        "adjustedLP": 2533,
+        "timestamp": "2026-12-27T14:53:44.489657+00:00",
         "region": "EUW"
       }
     ],
@@ -69855,6 +69873,15 @@
         "lp": 62,
         "adjustedLP": 2262,
         "timestamp": "2026-12-27T04:58:35.223322+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "Wiowid",
+        "tier": "EMERALD",
+        "rank": "II",
+        "lp": 62,
+        "adjustedLP": 2262,
+        "timestamp": "2026-12-27T14:53:47.533450+00:00",
         "region": "EUW"
       }
     ],
@@ -96364,6 +96391,15 @@
         "adjustedLP": 1712,
         "timestamp": "2026-12-27T04:58:42.281029+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "sevan",
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 12,
+        "adjustedLP": 1712,
+        "timestamp": "2026-12-27T14:53:54.890993+00:00",
+        "region": "EUW"
       }
     ],
     "Feels": [
@@ -108101,6 +108137,15 @@
         "lp": 1039,
         "adjustedLP": 5039,
         "timestamp": "2026-12-27T04:58:53.915892+00:00",
+        "region": "NA"
+      },
+      {
+        "summonerName": "Feels",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 967,
+        "adjustedLP": 4967,
+        "timestamp": "2026-12-27T14:54:06.684144+00:00",
         "region": "NA"
       }
     ],
@@ -184357,6 +184402,15 @@
         "adjustedLP": 2145,
         "timestamp": "2026-12-27T04:58:46.569732+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Blueqion",
+        "tier": "EMERALD",
+        "rank": "III",
+        "lp": 45,
+        "adjustedLP": 2145,
+        "timestamp": "2026-12-27T14:53:59.359979+00:00",
+        "region": "EUW"
       }
     ],
     "Jesix": [
@@ -252404,6 +252458,15 @@
         "lp": 20,
         "adjustedLP": 1220,
         "timestamp": "2026-12-27T04:58:55.480223+00:00",
+        "region": "NA"
+      },
+      {
+        "summonerName": "FroneZone",
+        "tier": "GOLD",
+        "rank": "IV",
+        "lp": 20,
+        "adjustedLP": 1220,
+        "timestamp": "2026-12-27T14:54:08.083389+00:00",
         "region": "NA"
       }
     ],
