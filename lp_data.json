@@ -118958,6 +118958,15 @@
         "adjustedLP": 5532,
         "timestamp": "2026-12-28T18:55:34.668870+00:00",
         "region": "NA"
+      },
+      {
+        "summonerName": "staples",
+        "tier": "GRANDMASTER",
+        "rank": "I",
+        "lp": 1532,
+        "adjustedLP": 5532,
+        "timestamp": "2026-12-29T06:57:45.818089+00:00",
+        "region": "NA"
       }
     ],
     "Sir Kledington": [
@@ -131407,6 +131416,15 @@
         "adjustedLP": 4041,
         "timestamp": "2026-12-28T18:55:09.409685+00:00",
         "region": "EUW"
+      },
+      {
+        "summonerName": "Sir Kledington",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 13,
+        "adjustedLP": 4013,
+        "timestamp": "2026-12-29T06:57:19.661219+00:00",
+        "region": "EUW"
       }
     ],
     "BLBO": [
@@ -143729,6 +143747,15 @@
         "lp": 50,
         "adjustedLP": 2750,
         "timestamp": "2026-12-28T18:55:12.289120+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "BLBO",
+        "tier": "DIAMOND",
+        "rank": "I",
+        "lp": 50,
+        "adjustedLP": 2750,
+        "timestamp": "2026-12-29T06:57:22.696512+00:00",
         "region": "EUW"
       }
     ],
@@ -162680,6 +162707,15 @@
         "lp": 10,
         "adjustedLP": 1810,
         "timestamp": "2026-12-28T18:55:19.264721+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "blueqion(smurf)",
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 10,
+        "adjustedLP": 1810,
+        "timestamp": "2026-12-29T06:57:29.997883+00:00",
         "region": "EUW"
       }
     ],
@@ -217859,6 +217895,15 @@
         "lp": 70,
         "adjustedLP": 2770,
         "timestamp": "2026-12-28T18:55:30.307538+00:00",
+        "region": "EUW"
+      },
+      {
+        "summonerName": "veigarv2",
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 16,
+        "adjustedLP": 4016,
+        "timestamp": "2026-12-29T06:57:41.535997+00:00",
         "region": "EUW"
       }
     ],
